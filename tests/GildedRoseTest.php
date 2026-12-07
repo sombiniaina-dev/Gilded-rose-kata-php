@@ -1,5 +1,9 @@
 <?php
 
+namespace Tests;
+
+use GildedRose\Item;
+use GildedRose\GildedRose;
 use PHPUnit\Framework\TestCase;
 
 class GildedRoseTest extends TestCase
